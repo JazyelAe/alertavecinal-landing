@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">AlertaVecinal</title>
+  <rect width="512" height="512" rx="116" fill="#e63946"/>
+  <!-- señal de aviso que sale del techo -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="26">
+    <path d="M196 138a84 84 0 0 1 120 0" opacity=".55"/>
+    <path d="M160 102a134 134 0 0 1 192 0" opacity=".3"/>
+  </g>
+  <!-- casa -->
+  <path d="M256 168 118 290c-9 8-3 22 9 22h25v88c0 11 9 20 20 20h168c11 0 20-9 20-20v-88h25c12 0 18-14 9-22Z" fill="#fff"/>
+  <!-- punto de alerta (puerta) -->
+  <rect x="236" y="292" width="40" height="64" rx="20" fill="#1d3557"/>
+  <circle cx="256" cy="384" r="16" fill="#1d3557"/>
+</svg>

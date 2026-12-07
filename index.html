@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AlertaVecinal · Tu colonia avisa en segundos</title>
+  <meta name="description" content="AlertaVecinal es una red de seguridad vecinal: avisa a tus vecinos de un robo, una emergencia médica o una fuga de gas, con tu ubicación, en tiempo real y aunque no tengas señal.">
+  <meta name="theme-color" content="#1d3557">
+  <meta property="og:title" content="AlertaVecinal · Tu colonia avisa en segundos">
+  <meta property="og:description" content="Red de seguridad vecinal: alertas en tiempo real, en el mapa y como notificación, aunque no tengas señal.">
+  <meta property="og:image" content="logo-512.png">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <a class="marca" href="#" aria-label="AlertaVecinal, inicio">
+      <img src="logo.svg" alt="" width="40" height="40">
+      <span>AlertaVecinal</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#funciones">Funciones</a>
+      <a href="#instalar">Instalar</a>
+      <a href="#equipo">Equipo</a>
+    </nav>
+    <a class="btn btn-rojo btn-chico" href="https://jazyelae.github.io/alertavecinal/">Abrir la app</a>
+  </header>
+
+  <main id="contenido">
+    <!-- ============ HERO: la colonia avisando ============ -->
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="hero-lugar">Red de seguridad vecinal hecha en Puebla</p>
+        <h1>Cuando pasa algo en tu calle, tu colonia lo sabe en segundos.</h1>
+        <p class="hero-sub">Avisa de un robo, una emergencia médica o una fuga de gas con tu ubicación. Tus vecinos lo ven al instante en la lista, en el mapa y como notificación, aunque tú te hayas quedado sin señal.</p>
+        <div class="hero-acciones">
+          <a class="btn btn-rojo" href="https://jazyelae.github.io/alertavecinal/">Abrir AlertaVecinal</a>
+          <a class="btn btn-contorno" href="https://jazyelae.github.io/alertavecinal/?demo=1">Probar con datos de ejemplo</a>
+        </div>
+        <p class="hero-nota">Gratis. Sin descargar nada de una tienda: se instala desde el navegador en celular y computadora.</p>
+      </div>
+
+      <div class="hero-escena" aria-hidden="true">
+        <svg class="colonia" viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <pattern id="manzanas" width="96" height="84" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)">
+              <rect width="96" height="84" fill="#16304f"/>
+              <rect x="10" y="10" width="76" height="64" rx="6" fill="#1d3a5f"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="560" fill="url(#manzanas)"/>
+          <path d="M-20 380 C 160 330, 300 420, 620 300" stroke="#2a4d76" stroke-width="26" fill="none"/>
+          <path d="M-20 380 C 160 330, 300 420, 620 300" stroke="#3b6390" stroke-width="2" stroke-dasharray="10 12" fill="none"/>
+          <g class="pin p1"><circle class="onda" cx="80" cy="240" r="10"/><circle cx="80" cy="240" r="10" class="robo"/></g>
+          <g class="pin p2"><circle class="onda" cx="215" cy="310" r="10"/><circle cx="215" cy="310" r="10" class="medica"/></g>
+          <g class="pin p3"><circle class="onda" cx="120" cy="430" r="10"/><circle cx="120" cy="430" r="10" class="gas"/></g>
+          <g class="pin p4"><circle class="onda" cx="260" cy="500" r="10"/><circle cx="260" cy="500" r="10" class="otro"/></g>
+          <g class="pin p5"><circle class="onda" cx="175" cy="170" r="12"/><circle cx="175" cy="170" r="12" class="robo"/></g>
+        </svg>
+        <figure class="telefono telefono-hero">
+          <img src="panel.webp" alt="" width="540" height="1168">
+        </figure>
+        <div class="aviso">
+          <img src="logo.svg" alt="" width="34" height="34">
+          <div>
+            <strong>Robo · AlertaVecinal</strong>
+            <span>Dos personas forzando la puerta del número 12, Calle 5 de Mayo</span>
+          </div>
+          <small>ahora</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Tipos de alerta ============ -->
+    <section class="tipos" aria-label="Tipos de alerta">
+      <p>Cuatro avisos, un color cada uno, en la lista, en el mapa y en la notificación:</p>
+      <ul>
+        <li class="t-robo">Robo</li>
+        <li class="t-medica">Emergencia médica</li>
+        <li class="t-gas">Fuga de gas</li>
+        <li class="t-otro">Otro</li>
+      </ul>
+    </section>
+
+    <!-- ============ Cómo funciona (es una secuencia real) ============ -->
+    <section id="como-funciona" class="seccion como">
+      <h2>De la calle al celular de tus vecinos</h2>
+      <ol class="pasos">
+        <li>
+          <h3>Te registras y el comité te aprueba</h3>
+          <p>Solo los vecinos verificados por el comité de la colonia pueden enviar alertas. Así no hay bromas ni desconocidos.</p>
+        </li>
+        <li>
+          <h3>Envías la alerta en tres toques</h3>
+          <p>Eliges el tipo, describes lo que pasa y el GPS agrega tu ubicación. Si quieres, tomas una foto como evidencia.</p>
+        </li>
+        <li>
+          <h3>Tu colonia la recibe al instante</h3>
+          <p>Aparece en tiempo real en la lista y en el mapa, y llega como notificación aunque los demás tengan la app cerrada.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ Funciones ============ -->
+    <section id="funciones" class="seccion funciones">
+      <h2>Hecha para el momento en que importa</h2>
+
+      <article class="funcion">
+        <figure class="telefono"><img src="mapa.webp" alt="Mapa de alertas en un celular, con un punto de color por cada alerta" loading="lazy" width="540" height="1200"></figure>
+        <div>
+          <h3>Todo lo que pasa, en el mapa</h3>
+          <p>Cada alerta es un punto con el color de su tipo. Tócalo y ves qué pasó, cuándo y la dirección exacta, para saber si es en tu calle o a tres cuadras.</p>
+        </div>
+      </article>
+
+      <article class="funcion invertida">
+        <figure class="telefono"><img src="notificacion.webp" alt="Aviso del comité que aparece sobre la app en un iPhone" loading="lazy" width="540" height="1169"></figure>
+        <div>
+          <h3>Te avisa aunque no estés viendo</h3>
+          <p>Con la app abierta aparece un aviso en pantalla y el teléfono vibra. Con la app cerrada llega como notificación del sistema. Las emergencias médicas y las fugas de gas vibran más fuerte.</p>
+        </div>
+      </article>
+
+      <article class="funcion destacada">
+        <figure class="telefono"><img src="sin-senal.webp" alt="La app sin conexión en un celular: la alerta queda guardada y se envía al volver la señal" loading="lazy" width="540" height="1169"></figure>
+        <div>
+          <p class="autor">Aportación de Jahir Jaziel Serrano Arana</p>
+          <h3>Alerta sin señal</h3>
+          <p>Las emergencias no esperan a que haya cobertura. Si no tienes internet, la alerta se guarda en tu teléfono y se envía sola en cuanto vuelve la señal, aunque hayas cerrado la app. Nunca se duplica y conserva la hora real en que la enviaste.</p>
+        </div>
+      </article>
+
+      <article class="funcion invertida destacada">
+        <figure class="telefono"><img src="calor.webp" alt="Mapa de calor con las zonas que concentran más robos" loading="lazy" width="540" height="1200"></figure>
+        <div>
+          <p class="autor">Aportación de Luis Alberto Xicali Díaz</p>
+          <h3>Mapa de calor de incidentes</h3>
+          <p>Las zonas en rojo concentran más alertas. Filtra por tipo y por fechas para saber qué calles requieren más cuidado y a qué hora conviene evitar caminar por ellas.</p>
+        </div>
+      </article>
+
+      <article class="funcion destacada">
+        <figure class="ventana"><img src="ficha.webp" alt="Ficha pública de Vecino Verificado con sus alertas útiles e insignia" loading="lazy" width="660" height="525"></figure>
+        <div>
+          <p class="autor">Aportación de Yeudiel Nain González Barrios</p>
+          <h3>Vecino Verificado Pro</h3>
+          <p>El comité ve quién reporta, qué tipo de incidente es más frecuente y cuántas alertas resultaron útiles. Cada vecino tiene una ficha pública con su insignia, sin mostrar su correo, teléfono ni domicilio.</p>
+        </div>
+      </article>
+
+      <article class="funcion invertida">
+        <figure class="ventana"><img src="boletin.webp" alt="Boletín público con las alertas de las últimas 24 horas y 7 días por tipo" loading="lazy" width="800" height="500"></figure>
+        <div>
+          <h3>Un boletín para toda la colonia</h3>
+          <p>Cualquiera puede consultar cuántas alertas hubo en las últimas 24 horas y en la semana, sin cuenta y sin instalar nada. Por privacidad solo se muestra el tipo y la zona aproximada, nunca nombres ni ubicaciones exactas.</p>
+          <a class="enlace" href="https://script.google.com/macros/s/AKfycbyA-8YNUHxTZ0XILx0vCNW0PV-lX_SlT-zDDEMG_7wUcgRelPpH_9_MfC0GzfSZihiJkg/exec?vista=boletin">Ver el boletín de hoy</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ Instalar ============ -->
+    <section id="instalar" class="seccion instalar">
+      <div class="instalar-texto">
+        <h2>Instálala en un minuto, sin tienda de apps</h2>
+        <p>AlertaVecinal es una aplicación web progresiva: abre como una app normal, con su propio ícono, y funciona sin conexión.</p>
+        <a class="btn btn-rojo" href="https://jazyelae.github.io/alertavecinal/">Abrir AlertaVecinal</a>
+      </div>
+      <div class="plataformas">
+        <div>
+          <h3>Android</h3>
+          <p>Abre la app en Chrome y toca «Instalar app», o menú ⋮ y «Agregar a la pantalla principal».</p>
+        </div>
+        <div>
+          <h3>iPhone</h3>
+          <p>Ábrela en Safari, toca Compartir y luego «Agregar a inicio». Las notificaciones requieren iOS 16.4 o posterior.</p>
+        </div>
+        <div>
+          <h3>Computadora</h3>
+          <p>En Chrome o Edge, pulsa el ícono de instalar en la barra de direcciones o el botón «Instalar app».</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Equipo ============ -->
+    <section id="equipo" class="seccion equipo">
+      <h2>Quiénes la hicimos</h2>
+      <p class="equipo-intro">Proyecto de la materia Aplicaciones Web Progresivas, Ingeniería en Desarrollo y Gestión de Software, Universidad Tecnológica de Puebla. Grupo 10° D, con la profesora Mather Xóchitl Mendoza Piscil.</p>
+      <ul class="integrantes">
+        <li>
+          <span class="inicial" aria-hidden="true">J</span>
+          <strong>Jahir Jaziel Serrano Arana</strong>
+          <span>Aplicación base, caché y modo sin conexión, backend y Alerta sin señal</span>
+        </li>
+        <li>
+          <span class="inicial" aria-hidden="true">L</span>
+          <strong>Luis Alberto Xicali Díaz</strong>
+          <span>Mapa de alertas, notificaciones push y Mapa de calor</span>
+        </li>
+        <li>
+          <span class="inicial" aria-hidden="true">Y</span>
+          <strong>Yeudiel Nain González Barrios</strong>
+          <span>Administración, instalación y Vecino Verificado Pro</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cierre">
+      <img src="logo.svg" alt="" width="72" height="72">
+      <h2>Tu colonia, más segura entre todos.</h2>
+      <a class="btn btn-blanco" href="https://jazyelae.github.io/alertavecinal/">Abrir AlertaVecinal</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>AlertaVecinal, Universidad Tecnológica de Puebla, 2026</p>
+    <nav aria-label="Enlaces del proyecto">
+      <a href="https://jazyelae.github.io/alertavecinal/">Aplicación</a>
+      <a href="https://github.com/JazyelAe/alertavecinal">Código fuente</a>
+      <a href="https://script.google.com/macros/s/AKfycbyA-8YNUHxTZ0XILx0vCNW0PV-lX_SlT-zDDEMG_7wUcgRelPpH_9_MfC0GzfSZihiJkg/exec?vista=boletin">Boletín público</a>
+    </nav>
+  </footer>
+</body>
+</html>
